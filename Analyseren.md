@@ -1,7 +1,7 @@
 ## Miro
 
 Bekijk hier ons Miro board.
-<img width="663" alt="Screenshot 2023-09-27 at 14 46 37" src="https://github.com/sannevanseeventer/lose-your-head-the-client-case/assets/60781257/d962b688-29e4-46c8-9b85-84fe673a2813">
+![miro board](https://github.com/sannevanseeventer/lose-your-head-the-client-case/assets/60781257/d962b688-29e4-46c8-9b85-84fe673a2813)
 
 
 ## Data structuur
