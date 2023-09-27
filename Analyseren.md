@@ -1,6 +1,6 @@
 ## Miro
 
-Bekijk hier ons Miro board.
+Bekijk [hier](https://miro.com/app/board/uXjVMhwd6WI=/?share_link_id=853928656193) ons Miro board.
 ![miro board](https://github.com/sannevanseeventer/lose-your-head-the-client-case/assets/60781257/d962b688-29e4-46c8-9b85-84fe673a2813)
 
 
