@@ -11,3 +11,5 @@
 4. [Integreren⚙️](https://github.com/sannevanseeventer/SPATwater-2.0/wiki/4.-Integreren⚙️)
 
 5. [Testen🔗](https://github.com/sannevanseeventer/SPATwater-2.0/wiki/5.Testen🔗)
+
+6. [Kampvuursessie🔥](https://github.com/sannevanseeventer/SPATwater-2.0/wiki/Kampvuursessie🔥)
