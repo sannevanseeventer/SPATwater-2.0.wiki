@@ -14,5 +14,7 @@
 
 6. [Kampvuursessie](https://github.com/sannevanseeventer/SPATwater-2.0/wiki/Kampvuursessie)
 
-7. [Standups](https://github.com/sannevanseeventer/SPATwater-2.0/wiki/Standups)
+7. [Feedback](https://github.com/sannevanseeventer/SPATwater-2.0/wiki/7.Feedback)
+
+8. [Standups](https://github.com/sannevanseeventer/SPATwater-2.0/wiki/8.Standups)
 
